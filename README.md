@@ -27,7 +27,7 @@ The model catches most fraud but produces many false alarms, which is the expect
 ## Project Structure
 
 ```
-LF_Project/
+Leepfork_Capstone_Project_Fraud_Detection_Predictor/
 ├── Fraud.py                              # Streamlit app
 ├── Visualization_Model_Training.ipynb    # EDA, feature engineering, training, evaluation
 ├── fraud_detection_pipeline.pkl          # Trained scikit-learn pipeline
@@ -39,8 +39,8 @@ LF_Project/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/VssUser/Leepfork_Capstone_Project_Fraud_Detection_Predictor.git
+cd Leepfork_Capstone_Project_Fraud_Detection_Predictor
 ```
 
 ### 2. Install dependencies
@@ -69,6 +69,10 @@ The dataset is not included in this repository because of its size (about 470 MB
 - The pipeline uses the default 0.5 threshold. The 0.9 results above come from applying `predict_proba(...) > 0.9` manually.
 - Only load `.pkl` files you created yourself or trust, since unpickling can execute arbitrary code.
 - PaySim is simulated data, so performance on real-world transactions would differ.
+
+## Author
+
+Aryan Yogi ([@VssUser](https://github.com/VssUser))
 
 ## Tech Stack
 
